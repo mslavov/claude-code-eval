@@ -1,0 +1,46 @@
+{
+  "name": "claude-code-eval",
+  "version": "1.0.0",
+  "description": "A promptfoo wrapper for evaluating Claude Code custom slash commands and sub-agents",
+  "main": "src/cli.js",
+  "bin": {
+    "claude-code-eval": "./bin/claude-code-eval"
+  },
+  "scripts": {
+    "test": "node src/cli.js test",
+    "lint": "eslint src/",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "claude-code",
+    "promptfoo",
+    "evaluation",
+    "testing",
+    "ai",
+    "cli"
+  ],
+  "author": "Milko Slavov <milko.slavov@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "promptfoo": "^0.90.0",
+    "yaml": "^2.3.4",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mslavov/claude-code-eval.git"
+  },
+  "homepage": "https://github.com/mslavov/claude-code-eval#readme",
+  "bugs": {
+    "url": "https://github.com/mslavov/claude-code-eval/issues"
+  }
+}
